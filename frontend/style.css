@@ -1,0 +1,126 @@
+/* الوضع العادي */
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+#task-input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #0078d7;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f1f1;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* تمييز المهام */
+li.completed span {
+  color: #2ecc71;              /* أخضر */
+  text-decoration: line-through;
+  font-weight: bold;
+}
+
+li.pending span {
+  color: #e74c3c;              /* أحمر */
+  font-weight: bold;
+}
+
+.actions button {
+  margin-left: 0.5rem;
+  background: #e74c3c;
+}
+
+.actions button.edit {
+  background: #f39c12;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+/* الوضع المظلم */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #121212;
+    color: #eee;
+  }
+
+  .container {
+    background: #1e1e1e;
+    box-shadow: 0 4px 12px rgba(255,255,255,0.05);
+  }
+
+  li {
+    background: #2c2c2c;
+  }
+
+  /* ألوان أوضح في الوضع المظلم */
+  li.completed span {
+    color: #4cd964;   /* أخضر فاتح */
+  }
+
+  li.pending span {
+    color: #ff453a;   /* أحمر فاتح */
+  }
+
+  #task-input {
+    background: #333;
+    color: #fff;
+    border: 1px solid #444;
+  }
+
+  button {
+    background: #0a84ff;
+  }
+}
